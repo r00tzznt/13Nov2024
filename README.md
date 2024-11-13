@@ -118,14 +118,16 @@ Get-ScheduledTask | Format-Table -Property TaskName,TaskPath,State,Triggers,Date
 Get-WmiObject -Class Win32_UserAccount | Format-Table -Property Name,SID,Disabled,PasswordRequired,PasswordExpires -AutoSize | Out-String -Width 4096 >> 22_outputPS.txt
 ```
 
+CMD:
+
 23. 
 ```ps1
-net user "username" >> 23_outputPS.txt
+net user >> 23_outputPS.txt
 ```
 
 24. 
 ```ps1
-net user >> 24_outputPS.txt
+net user "username" >> 24_outputPS.txt
 ```
 
 25.
@@ -157,3 +159,5 @@ sc query >> 29_outputPS.txt
 ```ps1
 wmic product get name,version >> 30_outputPS.txt
 ```
+
+
