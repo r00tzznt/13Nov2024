@@ -142,22 +142,17 @@ net accounts >> 26_outputPS.txt
 
 27.
 ```ps1
-net user "username" >> 27_outputPS.txt
+net start >> 27_outputPS.txt
 ```
 
 28.
 ```ps1
-net start >> 28_outputPS.txt
+sc query >> 28_outputPS.txt
 ```
 
-29.
+29. 
 ```ps1
-sc query >> 29_outputPS.txt
-```
-
-30. 
-```ps1
-wmic product get name,version >> 30_outputPS.txt
+wmic product get name,version >> 29_outputPS.txt
 ```
 
 
