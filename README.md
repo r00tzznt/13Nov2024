@@ -2,13 +2,14 @@
 
 > 13112024
 
-Vào CMD:
+> Vào CMD:
+
 ```ps1
 systeminfo >> Hostname.txt
 ```
 
+> Vào Powershell:
 ## 01.
-Vào Powershell:
 ```ps1
 Get-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\w32time\Parameters" -Name "NtpServer" >> 01_outputPS.txt
 ```
@@ -209,11 +210,15 @@ Get-WmiObject -Class Win32_ScheduledJob | Select-Object Name, Command, StartTime
 Get-WmiObject -Class Win32_UserAccount | Format-Table -Property Name,SID,Disabled,PasswordRequired,PasswordExpires -AutoSize | Out-String -Width 4096 >> 22_outputPS.txt
 ```
 
-CMD:
+> Vào CMD:
 
 ## 23. 
 ```ps1
 net user >> 23_outputPS.txt
+```
+
+```ps1
+type .\23_outputPS.txt
 ```
 
 ## 24. 
@@ -245,6 +250,3 @@ sc query >> 28_outputPS.txt
 ```ps1
 wmic product get name,version >> 29_outputPS.txt
 ```
-
-
-
